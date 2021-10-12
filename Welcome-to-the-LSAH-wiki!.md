@@ -75,5 +75,13 @@ Users can modify file input information to HLA-A, HLA-B, HLA-C, HLA-DR, HLA-DP, 
 <br>
 
 **7. Running R script for calculating frequency and HLA typing**
+<br>
 
+example R command: 
+<br>
+
+> result<-read.csv("processed_output.csv")
+
+<br>
+> Freq(result$HLA)
 <br>
