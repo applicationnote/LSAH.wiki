@@ -17,6 +17,8 @@ dustmasker -in HLA-A_gen.fasta -infmt fasta -parse_seqids -outfmt maskinfo_asn1_
 
 **2. Delete PCR primer sequences in sequencing fasta files**
 
+insilico_PCR.pl: https://github.com/chmaraj/InSilicoPCR
+
 perl in_silico_PCR.pl -s ./demultiplex.bc1001--bc1049.Q20.fasta -p Primersequence.txt -l 4970 -e > demultiplex.bc1001--bc1049.Q20.txt 2> 
 multiple_demultiplex.bc1001--bc1049.Q20.fasta
 
